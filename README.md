@@ -1,4 +1,4 @@
-# BEXT Installer
+# Unofficial BattleTech Extended: Tactics Installer Tool
 
 One program, `BEXT-Installer.exe`, that installs BattleTech Extended Tactics (BEXT) 2.0.0.4 with all 13 Community Asset Bundles (CAB), plus the add-ons you tick.
 
@@ -7,7 +7,7 @@ One program, `BEXT-Installer.exe`, that installs BattleTech Extended Tactics (BE
 1. Download two files in your browser, because their site has no direct link for programs. Leave them in Downloads:
    - [Extended_Tactics_2_0_0_4.zip](https://discourse.modsinexile.com/t/battletech-extended-tactics/1859)
    - [The Big Deal Add-On, BEX 2.0 Full Pack](https://discourse.modsinexile.com/t/the-big-deal-add-on-for-battletech-extended-tactics/631), only if you want The Big Deal or the Lore Pack
-2. Start `BEXT-Installer.exe` (from [Releases](https://github.com/drewpi/BEXT-Installer/releases)), choose the BATTLETECH folder, tick what you want, and press Install.
+2. Start `BEXT-Installer.exe` (from [Releases](https://github.com/drewpi/Unofficial-BattleTech-Extended-Tactics-Installer-Tool/releases)), choose the BATTLETECH folder, tick what you want, and press Install.
 
 Everything else comes from each author's GitHub, at a fixed version that is checked after download. Asset bundles that are already in the Mods folder are kept. With "Reuse asset bundles from another game folder" they are copied from another install. Only missing ones are downloaded (12 GB for all 13).
 
