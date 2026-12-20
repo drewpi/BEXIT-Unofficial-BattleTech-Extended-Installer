@@ -6,7 +6,7 @@
     <RootNamespace>BextInstaller</RootNamespace>
     <UseWindowsForms>true</UseWindowsForms>
     <LangVersion>latest</LangVersion>
-    <Version>1.0.1</Version>
+    <Version>1.0.2</Version>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>Ui\App.ico</ApplicationIcon>
     <DebugType>embedded</DebugType>
