@@ -39,6 +39,7 @@ public partial class MainForm
     private void CreateLayout()
     {
         Text = "Unofficial BattleTech Extended: Tactics Installer Tool";
+        Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); // the exe's own icon, src/Ui/App.ico
         Font = SystemFonts.MessageBoxFont;
         AutoScaleMode = AutoScaleMode.Dpi;
         ClientSize = new Size(1060, 960);

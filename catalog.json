@@ -272,7 +272,7 @@
       "id": "tbd",
       "name": "The Big Deal",
       "group": "Add-ons",
-      "description": "Hounfor's campaign, 1.7.5b. The right edition (with or without CAC) is picked for you, and the files it shares with other mods are merged.",
+      "description": "Optional. Hounfor's campaign, 1.7.5b. Needs one more file from your browser. The right edition (with or without CAC) is picked for you, and the files it shares with other mods are merged.",
       "suggests": ["tbd-medical"],
       "package": {
         "kind": "browserDownload",
@@ -407,23 +407,6 @@
       ]
     },
     {
-      "id": "cato-voices",
-      "name": "Custom Voices BEXT",
-      "group": "Cato's mods",
-      "description": "Voice packs for pilots.",
-      "requires": ["cac"],
-      "package": {
-        "kind": "gitHubSource",
-        "version": "v1",
-        "repository": "CatoHeresy/CustomVoicesBEXT",
-        "commit": "e7c54ca5171a96d89b0672f508d85e1b07d923d6",
-        "contentHash": "0a269611162c7bed3e1128b11c287a9ceb1d466725e249530982d2f1bbe27e66"
-      },
-      "copy": [
-        { "to": "Mods/CustomVoices" }
-      ]
-    },
-    {
       "id": "cato-dialogue",
       "name": "Rep Dialogue Variety",
       "group": "Cato's mods",
@@ -537,39 +520,6 @@
       },
       "copy": [
         { "from": "FriendlyFire", "to": "Mods/FriendlyFire" }
-      ]
-    },
-    {
-      "id": "portraitloader",
-      "name": "Commander Portrait Loader",
-      "description": "Loads extra pilot portraits.",
-      "hidden": true,
-      "package": {
-        "kind": "gitHubRelease",
-        "version": "2.0.4",
-        "file": "CommanderPortraitLoader.zip",
-        "repository": "BattletechModders/CommanderPortraitLoader",
-        "sha256": "e0b47c97c0c667894ae961bcc16022be1b9a1015cd6057f13d23388af141f961"
-      },
-      "copy": [
-        { "to": "Mods" }
-      ]
-    },
-    {
-      "id": "cato-sprites",
-      "name": "Pilot Sprites",
-      "group": "Cato's mods",
-      "description": "Cato's pilot portraits. Commander Portrait Loader is installed with them.",
-      "requires": ["portraitloader"],
-      "package": {
-        "kind": "gitHubSource",
-        "version": "v2.0",
-        "repository": "CatoHeresy/Battletech-Pilot-Sprites-Repo",
-        "commit": "619249550488a7c6e0a615947b5983cf573e85f7",
-        "contentHash": "2f1a0edd5f5e917a8354278c3ae3fd6eb50734b3d1f3b49b6db04dfd9b15cc06"
-      },
-      "copy": [
-        { "to": "Mods/CommanderPortraitLoader/Portraits", "flattenPicturesWithPrefix": "CatoSprites_", "skipPicturesWith": ["emblem"] }
       ]
     }
   ]

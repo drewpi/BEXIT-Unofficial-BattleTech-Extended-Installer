@@ -5,9 +5,8 @@ One program, `Unofficial-BattleTech-Extended-Tactics-Installer-Tool.exe`, that i
 ## Use
 
 1. Start `Unofficial-BattleTech-Extended-Tactics-Installer-Tool.exe` (from [Releases](https://github.com/drewpi/Unofficial-BattleTech-Extended-Tactics-Installer-Tool/releases)), choose the BATTLETECH folder, tick what you want, and press Install.
-2. Two files have to be downloaded in your browser, because their site has no direct link for programs. When one is missing, the installer opens its page for you. Save it in Downloads, then press Install again:
-   - [Extended_Tactics_2_0_0_4.zip](https://discourse.modsinexile.com/t/battletech-extended-tactics/1859)
-   - [The Big Deal Add-On, BEX 2.0 Full Pack](https://discourse.modsinexile.com/t/the-big-deal-add-on-for-battletech-extended-tactics/631), only if you want The Big Deal or the Lore Pack
+2. One file has to be downloaded in your browser, because its site has no direct link for programs: [Extended_Tactics_2_0_0_4.zip](https://discourse.modsinexile.com/t/battletech-extended-tactics/1859). When it is missing, the installer opens its page for you. Save it in Downloads, then press Install again.
+3. The Big Deal is optional. Only if you tick it (or the Lore Pack, which needs it), a second file comes the same way: [The Big Deal Add-On, BEX 2.0 Full Pack](https://discourse.modsinexile.com/t/the-big-deal-add-on-for-battletech-extended-tactics/631).
 
 Everything else comes from each author's GitHub, at a fixed version that is checked after download. Asset bundles that are already in the Mods folder are kept. With "Reuse asset bundles from another game folder" they are copied from another install. Only missing ones are downloaded (12 GB for all 13).
 
@@ -20,13 +19,11 @@ Your old Mods folder is replaced and kept as a backup. "Undo last install" puts 
 | CAC | |
 | Expansion Pack | CAC |
 | Solaris 7 | |
-| The Big Deal | Improved Medical Upgrades (can be cleared) |
+| The Big Deal (needs one more browser download) | Improved Medical Upgrades (can be cleared) |
 | Lore Pack: 4th Succession War | CAC, The Big Deal, Solaris 7, More Missions, Company Decorations |
 | Blacknova: More Missions, Command Abilities, No Easy Fix | CAC |
 | Blacknova: Company Decorations | |
-| Cato: Custom Voices BEXT | CAC |
 | Cato: Rep Dialogue Variety, Loading Tips, Triple Argo Costs, Better Clan Salvage, Directorate Restored, Friendly Fire | |
-| Cato: Pilot Sprites | Commander Portrait Loader |
 
 Blacknova's Family Business, Hard to Resolve and Rusted Metal are not in the list: their repositories hold only a README.
 
@@ -34,7 +31,9 @@ Blacknova's Family Business, Hard to Resolve and Rusted Metal are not in the lis
 
 The whole Mods folder is built in a side folder first. Every file has one owner. A second mod may touch a file only when its content is the same, or when `catalog.json` has a rule for that path and that owner. Anything else stops the install before the game folder is touched. Files that two mods both need to change are merged (`src/Merging`). `BEXT-Installer\report.txt` in the game folder lists every merge and replacement.
 
-## The Big Deal
+## The Big Deal (optional)
+
+Nothing else needs The Big Deal except the Lore Pack. When you do tick it:
 
 - The edition with or without CAC is picked from what you ticked.
 - Its whole copies of MechAffinity's settings and affinities would undo BEXT's and the Expansion Pack's, so only what they add is merged in. No chassis is placed twice, which would stop the game from loading.
@@ -78,6 +77,6 @@ Options of `Unofficial-BattleTech-Extended-Tactics-Installer-Tool.exe`:
 
 ## License
 
-The installer is under the [MIT License](LICENSE), except for the banner: `src/Ui/Banner.jpg` is artwork from the game BATTLETECH and belongs to its owners, and the title in `src/Ui/BannerTitle.png` is set in the font Battletech Oldstyle by Jason M. Knight, which is free for non-profit use. It contains Newtonsoft.Json, see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+The installer is under the [MIT License](LICENSE), except for the banner and the icon: `src/Ui/Banner.jpg` and `src/Ui/App.ico` are artwork from the game BATTLETECH and belongs to its owners, and the title in `src/Ui/BannerTitle.png` is set in the font Battletech Oldstyle by Jason M. Knight, which is free for non-profit use. It contains Newtonsoft.Json, see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 The mods are not part of this repository. They belong to their authors, and are downloaded from where the authors published them. This is a fan project, not connected to the makers of BATTLETECH.
