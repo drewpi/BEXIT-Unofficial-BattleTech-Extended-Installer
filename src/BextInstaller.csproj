@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>BEXT-Installer</AssemblyName>
+    <RootNamespace>BextInstaller</RootNamespace>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <Version>1.0.0</Version>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <DebugType>embedded</DebugType>
+    <!-- Error messages name source files. This keeps the folders of the PC that built it out of them. -->
+    <PathMap>$(MSBuildProjectDirectory)=src</PathMap>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <EmbeddedResource Include="..\catalog.json" LogicalName="catalog.json" />
+  </ItemGroup>
+  <!-- Newtonsoft.Json travels inside the exe, so the installer is one file. -->
+  <ItemGroup>
+    <PackageReference Update="Newtonsoft.Json" GeneratePathProperty="true" />
+    <EmbeddedResource Include="$(PkgNewtonsoft_Json)\lib\net45\Newtonsoft.Json.dll" LogicalName="Newtonsoft.Json.dll" Condition="'$(PkgNewtonsoft_Json)' != ''" />
+  </ItemGroup>
+</Project>

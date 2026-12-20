@@ -1,0 +1,576 @@
+{
+  "mods": [
+    {
+      "id": "bext",
+      "name": "BattleTech Extended Tactics",
+      "alwaysInstalled": true,
+      "package": {
+        "kind": "browserDownload",
+        "version": "2.0.0.4",
+        "file": "Extended_Tactics_2_0_0_4.zip",
+        "page": "https://discourse.modsinexile.com/t/battletech-extended-tactics/1859",
+        "size": 97742514,
+        "sha256": "8eb33e43e86988db128d717782ba184d1d43071d2d3a828701ab666ffae4cde4"
+      },
+      "copy": [
+        { "from": "", "to": "" }
+      ]
+    },
+    {
+      "id": "modtek",
+      "name": "ModTek",
+      "alwaysInstalled": true,
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v4.5.1",
+        "file": "ModTek.zip",
+        "repository": "BattletechModders/ModTek",
+        "sha256": "53c038c1142c1552dcf7687bbee2b00d795b4691ff50a8c10901913cfa2339a9"
+      },
+      "copy": [
+        { "from": "", "to": "" }
+      ],
+      "mayReplace": [
+        { "files": "Mods/ModTek/**", "of": "bext", "because": "newer ModTek" },
+        { "files": "doorstop/**", "of": "bext", "because": "newer ModTek" },
+        { "files": "*", "of": "bext", "because": "newer ModTek loader files" }
+      ]
+    },
+    {
+      "id": "cab-misc",
+      "name": "CAB-Misc",
+      "alwaysInstalled": true,
+      "package": {
+        "kind": "gitHubSource",
+        "version": "master@233c98f",
+        "repository": "BattletechModders/Community-Asset-Bundle-Miscellaneous",
+        "commit": "233c98f81499a26f32a63289dede7e0d056c83b2"
+      },
+      "bundle": { "folder": "CAB-Misc", "fileCount": 170, "totalBytes": 1472171066 }
+    },
+    {
+      "id": "cab-tanks",
+      "name": "CAB-Tanks",
+      "alwaysInstalled": true,
+      "package": {
+        "kind": "gitHubSource",
+        "version": "master@60169ee",
+        "repository": "BattletechModders/Community-Asset-Bundle-Tanks",
+        "commit": "60169ee04ef622bfd9ee0682ea3f9ef53be7ba7f"
+      },
+      "bundle": { "folder": "CAB-Tank", "fileCount": 341, "totalBytes": 1536500430 }
+    },
+    {
+      "id": "cab-is-claninvasion",
+      "name": "CAB-IS-ClanInvasion",
+      "alwaysInstalled": true,
+      "package": {
+        "kind": "gitHubSource",
+        "version": "master@6d9065a",
+        "repository": "BattletechModders/Community-Asset-Bundle-IS-ClanInvasion",
+        "commit": "6d9065ab51a09a9fac377476c0c7147c1af86262"
+      },
+      "bundle": { "folder": "CAB-IS-ClanInvasion", "fileCount": 74, "totalBytes": 1338702660 }
+    },
+    {
+      "id": "cab-is-civilwar",
+      "name": "CAB-IS-CivilWar",
+      "alwaysInstalled": true,
+      "package": {
+        "kind": "gitHubSource",
+        "version": "master@8292543",
+        "repository": "BattletechModders/Community-Asset-Bundle-IS-CivilWar",
+        "commit": "8292543ab79c5d689d0b75bbdcd9ac4e57d7fadb"
+      },
+      "bundle": { "folder": "CAB-IS-CivilWar", "fileCount": 76, "totalBytes": 1250715055 }
+    },
+    {
+      "id": "cab-is-customs",
+      "name": "CAB-IS-Customs",
+      "alwaysInstalled": true,
+      "package": {
+        "kind": "gitHubSource",
+        "version": "master@3abd0ff",
+        "repository": "BattletechModders/Community-Asset-Bundle-IS-Customs",
+        "commit": "3abd0ffe30829e40b2c24178ef7381d806f614f4"
+      },
+      "bundle": { "folder": "CAB-IS-Customs", "fileCount": 169, "totalBytes": 3139556732 }
+    },
+    {
+      "id": "cab-clan-modern",
+      "name": "CAB-Clan-Modern",
+      "alwaysInstalled": true,
+      "package": {
+        "kind": "gitHubSource",
+        "version": "master@85414ab",
+        "repository": "BattletechModders/Community-Asset-Bundle-Clan-Modern",
+        "commit": "85414abfeb282d42ce655c0850ace2236144c60c"
+      },
+      "bundle": { "folder": "CAB-Clan-Modern", "fileCount": 92, "totalBytes": 1581166269 }
+    },
+    {
+      "id": "cab-customunits",
+      "name": "CAB-CustomUnits",
+      "alwaysInstalled": true,
+      "package": {
+        "kind": "gitHubSource",
+        "version": "master@da605f5",
+        "repository": "BattletechModders/Community-Asset-Bundle-CustomUnits",
+        "commit": "da605f5004d367f63cde0c8a7916aa143e1a67a0"
+      },
+      "bundle": { "folder": "CAB-CU", "fileCount": 205, "totalBytes": 1264675553 }
+    },
+    {
+      "id": "cab-aerospace",
+      "name": "CAB-Aerospace",
+      "alwaysInstalled": true,
+      "package": {
+        "kind": "gitHubSource",
+        "version": "master@0d30ea1",
+        "repository": "BattletechModders/Community-Asset-Bundle-Aerospace",
+        "commit": "0d30ea17969612b520a9dfad1873739c55f50fbd"
+      },
+      "bundle": { "folder": "CAB-Aerospace", "fileCount": 47, "totalBytes": 280965447 }
+    },
+    {
+      "id": "cab-clan-goldencentury",
+      "name": "CAB-Clan-GoldenCentury",
+      "alwaysInstalled": true,
+      "package": {
+        "kind": "gitHubSource",
+        "version": "master@50fd5a3",
+        "repository": "BattletechModders/Community-Asset-Bundle-Clan-GoldenCentury",
+        "commit": "50fd5a35b106a9a03cc80ac9b148a8f73074effc"
+      },
+      "bundle": { "folder": "CAB-Clan-GoldenCentury", "fileCount": 109, "totalBytes": 1893845564 }
+    },
+    {
+      "id": "cab-is-starleague",
+      "name": "CAB-IS-StarLeague",
+      "alwaysInstalled": true,
+      "package": {
+        "kind": "gitHubSource",
+        "version": "master@9248c74",
+        "repository": "BattletechModders/Community-Asset-Bundle-IS-StarLeague",
+        "commit": "9248c745d3ad239ea45a3b828899d91d4af08714"
+      },
+      "bundle": { "folder": "CAB-IS-StarLeague", "fileCount": 96, "totalBytes": 1521828021 }
+    },
+    {
+      "id": "cab-maps",
+      "name": "CAB-Maps",
+      "alwaysInstalled": true,
+      "package": {
+        "kind": "gitHubSource",
+        "version": "master@20333e9",
+        "repository": "BattletechModders/Community-Asset-Bundle-Maps",
+        "commit": "20333e9b18a9e237d66b8ec6a05283488f43c7df"
+      },
+      "bundle": { "folder": "CAB-Maps", "fileCount": 122, "totalBytes": 101855652 }
+    },
+    {
+      "id": "cab-is-darkage",
+      "name": "CAB-IS-DarkAge",
+      "alwaysInstalled": true,
+      "package": {
+        "kind": "gitHubSource",
+        "version": "master@cd455da",
+        "repository": "BattletechModders/Community-Asset-Bundle-IS-DarkAge",
+        "commit": "cd455da0893b8ebfce3d6abc42a572274add0d6f"
+      },
+      "bundle": { "folder": "CAB-IS-DarkAge", "fileCount": 34, "totalBytes": 495636131 }
+    },
+    {
+      "id": "cab-3025",
+      "name": "CAB-3025",
+      "alwaysInstalled": true,
+      "package": {
+        "kind": "gitHubSource",
+        "version": "master@fc293cf",
+        "repository": "BattletechModders/CAB-3025",
+        "commit": "fc293cf7ccf54f04306654322de77f79f2f5733b"
+      },
+      "bundle": { "folder": "CAB-3025", "fileCount": 142, "totalBytes": 2340388778 }
+    },
+    {
+      "id": "cac",
+      "name": "CAC (Custom Ammo Categories)",
+      "group": "Add-ons",
+      "description": "BTX_CAC_Compatibility 2.0.3.2: new weapon and ammo rules, plus CustomUnits. MechResizer, BTMLColorLOSMod, Retrainer and StabilePiloting are left out with it, because they clash.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v2.0.3.2",
+        "file": "BTX_CAC_Compatibility.zip",
+        "repository": "mcb5637/BTX_CAC_Compatibility",
+        "sha256": "b05770179fb7c69839b964ab87d4e183e305734b3f655785215a6b5849b6730b"
+      },
+      "removeFirst": ["BTMLColorLOSMod", "IRBTModUtils", "MechResizer", "Retrainer", "StabilePiloting"],
+      "copy": [
+        { "to": "Mods", "skip": ["ModTek/Injectors/ModTekInjector.dll"] }
+      ],
+      "mayReplace": [
+        { "files": "Mods/FullXotlTables/XotlTables/**", "of": "bext", "because": "CAC unit tables" },
+        { "files": "Mods/BiggerDrops/**", "of": "bext", "because": "CAC build" },
+        { "files": "Mods/IRTweaks/mod.json", "of": "bext", "because": "CAC settings" },
+        { "files": "Mods/BT_Extended_Timeline/mod.json", "of": "bext", "because": "CAC settings" }
+      ]
+    },
+    {
+      "id": "solaris",
+      "name": "Solaris 7",
+      "group": "Add-ons",
+      "description": "Mission Pack for BEX 0.2.3: the Solaris 7 mod, the new mission types it uses, and Colourful Flashpoints.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v0.2.3",
+        "file": "MissionPack-BEX_v0.2.3.zip",
+        "repository": "AkiraBrahe/MissionPack-BEX",
+        "sha256": "1c8a0ea8a8b84d09255df44bc423f8dbdb04129e79959eed483f0def42f2fb86"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ],
+      "mayReplace": [
+        { "files": "Mods/MissionControl/**", "of": "bext", "because": "Mission Pack build of Mission Control" }
+      ]
+    },
+    {
+      "id": "ep",
+      "name": "Expansion Pack",
+      "group": "Add-ons",
+      "description": "BTX Expansion Pack 1.4.2: more 'Mechs and playable vehicles.",
+      "requires": ["cac"],
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v1.4.2",
+        "file": "BTX_ExpansionPack-v1.4.2.zip",
+        "repository": "AkiraBrahe/BTX_ExpansionPack",
+        "sha256": "e480db3112097ef2b677eaa6de70017531851faeee91e13157a8e3e9a3cf6399"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ],
+      "mayReplace": [
+        { "files": "Mods/FullXotlTables/**", "of": "bext", "because": "Expansion Pack build" },
+        { "files": "Mods/BiggerDrops/**", "of": "bext", "because": "Expansion Pack build" },
+        { "files": "Mods/MissionControl/**", "of": "bext", "because": "Expansion Pack build" },
+        { "files": "Mods/CustomFilters/**", "of": "bext", "because": "Expansion Pack build" },
+        { "files": "Mods/BTSimpleMechAssembly/mod.json", "of": "bext", "because": "Expansion Pack build" },
+        { "files": "Mods/BTX_CAC_Compatibility/**", "of": "cac", "because": "Expansion Pack build" },
+        { "files": "Mods/CustomUnits/**", "of": "cac", "because": "Expansion Pack build" },
+        { "files": "Mods/BiggerDrops/**", "of": "cac", "because": "Expansion Pack build" },
+        { "files": "Mods/Abilifier/**", "of": "cac", "because": "Expansion Pack build" },
+        { "files": "Mods/CustomActivatableEquipment/**", "of": "cac", "because": "Expansion Pack build" },
+        { "files": "Mods/CustomAmmoCategories/**", "of": "cac", "because": "Expansion Pack build" },
+        { "files": "Mods/BT_Extended_Timeline/mod.json", "of": "cac", "because": "Expansion Pack build" },
+        { "files": "Mods/MissionControl/settings.json", "of": "solaris", "because": "Expansion Pack build" },
+        { "files": "Mods/ColourfulFlashpoints/settings.json", "of": "solaris", "because": "Expansion Pack build" },
+        { "files": "Mods/ColourfulFlashpoints/mod.json", "of": "solaris", "because": "Expansion Pack build" }
+      ]
+    },
+    {
+      "id": "tbd",
+      "name": "The Big Deal",
+      "group": "Add-ons",
+      "description": "Hounfor's campaign, 1.7.5b. The right edition (with or without CAC) is picked for you, and the files it shares with other mods are merged.",
+      "suggests": ["tbd-medical"],
+      "package": {
+        "kind": "browserDownload",
+        "version": "1.7.5b",
+        "file": "The Big Deal Add-On – BEX 2.0 Full Pack.zip",
+        "page": "https://discourse.modsinexile.com/t/the-big-deal-add-on-for-battletech-extended-tactics/631",
+        "size": 62191961,
+        "sha256": "69c32001d1eeeaacf59aca1b7a003058e777d1a3cb103904c05b95df6fab86e6"
+      },
+      "copy": [
+        { "insideZip": "*Add-On*BEXT 2.0.zip", "to": "Mods", "skip": ["JwTweaks", "MechAffinity/settings.json", "MechAffinity/AffinityDefs"], "notWith": "cac" },
+        { "insideZip": "*Add-On*BEXT 2.0.zip", "from": "MechAffinity", "to": "@merge/MechAffinity", "skip": ["QuirkDefs"], "notWith": "cac" },
+        { "insideZip": "*Add-On*BEXT 2.0 + CAC.zip", "to": "Mods", "skip": ["JwTweaks", "MechAffinity/settings.json", "MechAffinity/AffinityDefs"], "onlyWith": "cac" },
+        { "insideZip": "*Add-On*BEXT 2.0 + CAC.zip", "from": "MechAffinity", "to": "@merge/MechAffinity", "skip": ["QuirkDefs"], "onlyWith": "cac" },
+        { "insideZip": "*Add-On*BEXT 2.0.zip", "from": "JwTweaks", "to": "Mods/JwTweaks", "notWith": "ep" }
+      ],
+      "mayReplace": [
+        { "files": "Mods/FullXotlTables/XotlTables/**", "of": "bext", "because": "The Big Deal unit tables" },
+        { "files": "Mods/FullXotlTables/XotlTables/**", "of": "cac", "because": "The Big Deal unit tables, which include the CAC rows" },
+        { "files": "Mods/BTAdditionalDificultyOptions/BTAdditionalDificultyOptions.dll", "of": "bext", "because": "The Big Deal build" },
+        { "files": "Mods/VXI_FlashpointShift/**", "of": "bext", "because": "The Big Deal story fix" },
+        { "files": "Mods/MechAffinity/QuirkDefs/**", "of": "bext", "because": "The Big Deal quirks" }
+      ]
+    },
+    {
+      "id": "tbd-medical",
+      "name": "The Big Deal: Improved Medical Upgrades",
+      "group": "Add-ons",
+      "description": "Hounfor's optional patch: better Argo med bay upgrades.",
+      "requires": ["tbd"],
+      "package": {
+        "kind": "browserDownload",
+        "version": "1.7.5b",
+        "file": "The Big Deal Add-On – BEX 2.0 Full Pack.zip",
+        "page": "https://discourse.modsinexile.com/t/the-big-deal-add-on-for-battletech-extended-tactics/631",
+        "size": 62191961,
+        "sha256": "69c32001d1eeeaacf59aca1b7a003058e777d1a3cb103904c05b95df6fab86e6"
+      },
+      "copy": [
+        { "insideZip": "Improved Medical Upgrades.zip", "to": "Mods" }
+      ],
+      "mayReplace": [
+        { "files": "Mods/fps_TheBigDealBEXCE/shipUpgrades/**", "of": "tbd", "because": "the author's optional patch" }
+      ]
+    },
+    {
+      "id": "bn-missions",
+      "name": "More Missions",
+      "group": "Blacknova's mods",
+      "description": "More Missions 0.2: Combat Patrol and other new contracts.",
+      "requires": ["cac"],
+      "package": {
+        "kind": "gitHubSource",
+        "version": "0.2",
+        "repository": "mattacma-cloud/More-Missions",
+        "commit": "bdbfac5653ca1a28ad8d67adac8f2b3476415475",
+        "contentHash": "24b3585e068f9f560f51f387d1ff7852844e64f279ae83769ffc7d38dfe2c696"
+      },
+      "copy": [
+        { "from": "MissionControl", "to": "Mods/MissionControl" },
+        { "from": "MoreMissions", "to": "Mods/MoreMissions" }
+      ]
+    },
+    {
+      "id": "bn-decorations",
+      "name": "Company Decorations",
+      "group": "Blacknova's mods",
+      "description": "Company Decorations 1.0.2: medals and awards.",
+      "package": {
+        "kind": "gitHubSource",
+        "version": "1.0.2",
+        "repository": "mattacma-cloud/Decorations",
+        "commit": "a61e76289f357e98d05b7e1bbf3bac279f65a92a",
+        "contentHash": "d4cf714d6d88fc180d674f3ee37cfd09f99bf8bf36eeedd7b223bdde31e9c9cb"
+      },
+      "copy": [
+        { "to": "Mods/CompanyDecorations" }
+      ]
+    },
+    {
+      "id": "lore",
+      "name": "Lore Pack: 4th Succession War",
+      "group": "Add-ons",
+      "description": "Blacknova's Lore Pack 0.1.795.",
+      "requires": ["cac", "tbd", "solaris", "bn-missions", "bn-decorations"],
+      "package": {
+        "kind": "gitHubSource",
+        "version": "0.1.795",
+        "repository": "mattacma-cloud/Lore-Packs",
+        "commit": "f4d84f568d759161b0b886113435fdcca6c4d332",
+        "contentHash": "894a502a4005dfa55102421f9f8dfd6f7652bc10ecdace6df84a77cfc8c572eb"
+      },
+      "copy": [
+        { "from": "Lore_Pack_4SW", "to": "Mods/Lore_Pack_4SW" },
+        { "from": "LorePack_Helpers", "to": "Mods/LorePack_Helpers" },
+        { "from": "Lore_Pack_4SW_FP_Cap", "to": "Mods/Lore_Pack_4SW_FP_Cap" },
+        { "from": "MissionControl", "to": "Mods/MissionControl" }
+      ]
+    },
+    {
+      "id": "bn-command",
+      "name": "Command Abilities",
+      "group": "Blacknova's mods",
+      "description": "Combat orders for your commander.",
+      "requires": ["cac"],
+      "package": {
+        "kind": "gitHubSource",
+        "version": "16 Dec 2026",
+        "repository": "mattacma-cloud/Command-Abilities",
+        "commit": "e5745a79242636d17c4327fe70c9460eda2e6365",
+        "contentHash": "9adcb8238ce02fc7ccbc90997f7977aad003a6c83d2365828126a4a48eca418c"
+      },
+      "copy": [
+        { "from": "CommandAbilities", "to": "Mods/CommandAbilities" }
+      ]
+    },
+    {
+      "id": "bn-noeasyfix",
+      "name": "No Easy Fix",
+      "group": "Blacknova's mods",
+      "description": "No Easy Fix 2.0.0: harder refits.",
+      "requires": ["cac"],
+      "package": {
+        "kind": "gitHubSource",
+        "version": "2.0.0",
+        "repository": "mattacma-cloud/No-Easy-Fix",
+        "commit": "f01a7e35aa6081ae7c8cb0db65ee4cd4d96c6c84",
+        "contentHash": "d7fa1f67d69b116d8cbe42e5641fe1e1c32cbb8024f74eeb73d75891d8b0b7a5"
+      },
+      "copy": [
+        { "from": "NoEasyFix", "to": "Mods/NoEasyFix" }
+      ]
+    },
+    {
+      "id": "cato-voices",
+      "name": "Custom Voices BEXT",
+      "group": "Cato's mods",
+      "description": "Voice packs for pilots.",
+      "requires": ["cac"],
+      "package": {
+        "kind": "gitHubSource",
+        "version": "v1",
+        "repository": "CatoHeresy/CustomVoicesBEXT",
+        "commit": "e7c54ca5171a96d89b0672f508d85e1b07d923d6",
+        "contentHash": "0a269611162c7bed3e1128b11c287a9ceb1d466725e249530982d2f1bbe27e66"
+      },
+      "copy": [
+        { "to": "Mods/CustomVoices" }
+      ]
+    },
+    {
+      "id": "cato-dialogue",
+      "name": "Rep Dialogue Variety",
+      "group": "Cato's mods",
+      "description": "New dialogue and portraits for faction representatives.",
+      "package": {
+        "kind": "gitHubSource",
+        "version": "v2.4",
+        "repository": "CatoHeresy/BEXT-Rep-Dialogue-Variety",
+        "commit": "83e6c821b012a1433d58bf2d43391734fef11345",
+        "contentHash": "31413f08658e6b0b73c57707f417168cdbf9f8ee2b8493a701ca855a191b460c"
+      },
+      "copy": [
+        { "from": "Mods", "to": "Mods" }
+      ],
+      "mayReplace": [
+        { "files": "Mods/BT_Extended_CE/GameTips/general.txt", "of": "bext", "because": "the mod is an edit of this BEXT file" },
+        { "files": "Mods/BT_Extended_Timeline/enums/Faction.json", "of": "bext", "because": "the mod is an edit of this BEXT file" },
+        { "files": "Mods/BT_Extended_Timeline/factions/**", "of": "bext", "because": "the mod is an edit of this BEXT file" },
+        { "files": "Mods/BT_Extended_Timeline/cast/**", "of": "bext", "because": "the mod is an edit of this BEXT file" },
+        { "files": "Mods/BT_Extended_Timeline/portraits/**", "of": "bext", "because": "the mod is an edit of this BEXT file" }
+      ]
+    },
+    {
+      "id": "cato-tips",
+      "name": "Loading Tips",
+      "group": "Cato's mods",
+      "description": "More loading screen tips.",
+      "package": {
+        "kind": "gitHubSource",
+        "version": "1.3",
+        "repository": "CatoHeresy/CatoLoadingTips",
+        "commit": "b96a6a5004f76c458851b6b81a306989950cabdf",
+        "contentHash": "54f83e5e413c1997604a7039e1219bb7f41245a33ad491266d44d8af5cf871f6"
+      },
+      "copy": [
+        { "from": "Mods", "to": "Mods" }
+      ],
+      "mayReplace": [
+        { "files": "Mods/BT_Extended_CE/GameTips/general.txt", "of": "bext", "because": "the mod is an edit of this BEXT file" }
+      ]
+    },
+    {
+      "id": "cato-argo",
+      "name": "Triple Argo Costs",
+      "group": "Cato's mods",
+      "description": "Argo upgrades cost three times as much.",
+      "package": {
+        "kind": "gitHubSource",
+        "version": "V1.0",
+        "repository": "CatoHeresy/TripleArgoCosts",
+        "commit": "405c9f74fd3f7f53e494c2f00447a62c965e3159",
+        "contentHash": "820cebb8454378acf12c63b1b2d8b0c3b2825d9c5dbf534ffc88c18f4d57bcda"
+      },
+      "copy": [
+        { "from": "Mods", "to": "Mods" }
+      ],
+      "mayReplace": [
+        { "files": "Mods/BT_Extended_CE/StreamingAssets/data/constants/CareerDifficultySettings.json", "of": "bext", "because": "the mod is an edit of this BEXT file" },
+        { "files": "Mods/BT_Extended_Timeline/StreamingAssets/data/constants/CareerDifficultySettings.json", "of": "bext", "because": "the mod is an edit of this BEXT file" }
+      ]
+    },
+    {
+      "id": "cato-salvage",
+      "name": "Better Clan Salvage",
+      "group": "Cato's mods",
+      "description": "More salvage from Clan contracts.",
+      "package": {
+        "kind": "gitHubSource",
+        "version": "29 Oct 2026",
+        "repository": "CatoHeresy/BEX-Better-Clan-Salvage",
+        "commit": "151a893792433cfa6b67554bd856c59eff63c1ae",
+        "contentHash": "da1fb75e283377c87abbe1691204d668cfbc64358081c453ccc870788fc3e5da"
+      },
+      "copy": [
+        { "from": "Mods", "to": "Mods" }
+      ],
+      "mayReplace": [
+        { "files": "Mods/BT_Extended_Timeline/contracts_new/**", "of": "bext", "because": "the mod is an edit of this BEXT file" }
+      ]
+    },
+    {
+      "id": "cato-directorate",
+      "name": "Directorate Restored",
+      "group": "Cato's mods",
+      "description": "The Aurigan Directorate holds the Reach.",
+      "package": {
+        "kind": "gitHubSource",
+        "version": "V1.2.1",
+        "repository": "CatoHeresy/Directorate-Restored",
+        "commit": "ab81b9a7b24c19e048d9468e3e5e52ff8b71dd1d",
+        "contentHash": "8c3dbf7cab98a488c9bf9d28dfb93e04c33231d610f68d35f5671e92a2fc9760"
+      },
+      "copy": [
+        { "from": "Mods", "to": "Mods" }
+      ],
+      "mayReplace": [
+        { "files": "Mods/BT_Extended_Timeline/starsystemDefinitive/**", "of": "bext", "because": "the mod is an edit of this BEXT file" }
+      ]
+    },
+    {
+      "id": "cato-friendlyfire",
+      "name": "Friendly Fire",
+      "group": "Cato's mods",
+      "description": "Weapons can hit your own side.",
+      "package": {
+        "kind": "gitHubSource",
+        "version": "V1.0",
+        "repository": "CatoHeresy/FriendlyFireBEXT",
+        "commit": "f8fed2373f5058dcb3fe8d70a077e7daa53e3ad8",
+        "contentHash": "73d6379dd5ffa1597c985076d33d242c067390d7a10da01a3c77d3ad64b4e751"
+      },
+      "copy": [
+        { "from": "FriendlyFire", "to": "Mods/FriendlyFire" }
+      ]
+    },
+    {
+      "id": "portraitloader",
+      "name": "Commander Portrait Loader",
+      "description": "Loads extra pilot portraits.",
+      "hidden": true,
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "2.0.4",
+        "file": "CommanderPortraitLoader.zip",
+        "repository": "BattletechModders/CommanderPortraitLoader",
+        "sha256": "e0b47c97c0c667894ae961bcc16022be1b9a1015cd6057f13d23388af141f961"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "cato-sprites",
+      "name": "Pilot Sprites",
+      "group": "Cato's mods",
+      "description": "Cato's pilot portraits. Commander Portrait Loader is installed with them.",
+      "requires": ["portraitloader"],
+      "package": {
+        "kind": "gitHubSource",
+        "version": "v2.0",
+        "repository": "CatoHeresy/Battletech-Pilot-Sprites-Repo",
+        "commit": "619249550488a7c6e0a615947b5983cf573e85f7",
+        "contentHash": "2f1a0edd5f5e917a8354278c3ae3fd6eb50734b3d1f3b49b6db04dfd9b15cc06"
+      },
+      "copy": [
+        { "to": "Mods/CommanderPortraitLoader/Portraits", "flattenPicturesWithPrefix": "CatoSprites_", "skipPicturesWith": ["emblem"] }
+      ]
+    }
+  ]
+}
