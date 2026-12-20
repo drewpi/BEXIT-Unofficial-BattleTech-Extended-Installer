@@ -1,13 +1,13 @@
 # Unofficial BattleTech Extended: Tactics Installer Tool
 
-One program, `BEXT-Installer.exe`, that installs BattleTech Extended Tactics (BEXT) 2.0.0.4 with all 13 Community Asset Bundles (CAB), plus the add-ons you tick.
+One program, `Unofficial-BattleTech-Extended-Tactics-Installer-Tool.exe`, that installs BattleTech Extended Tactics (BEXT) 2.0.0.4 with all 13 Community Asset Bundles (CAB), plus the add-ons you tick.
 
 ## Use
 
-1. Download two files in your browser, because their site has no direct link for programs. Leave them in Downloads:
+1. Start `Unofficial-BattleTech-Extended-Tactics-Installer-Tool.exe` (from [Releases](https://github.com/drewpi/Unofficial-BattleTech-Extended-Tactics-Installer-Tool/releases)), choose the BATTLETECH folder, tick what you want, and press Install.
+2. Two files have to be downloaded in your browser, because their site has no direct link for programs. When one is missing, the installer opens its page for you. Save it in Downloads, then press Install again:
    - [Extended_Tactics_2_0_0_4.zip](https://discourse.modsinexile.com/t/battletech-extended-tactics/1859)
    - [The Big Deal Add-On, BEX 2.0 Full Pack](https://discourse.modsinexile.com/t/the-big-deal-add-on-for-battletech-extended-tactics/631), only if you want The Big Deal or the Lore Pack
-2. Start `BEXT-Installer.exe` (from [Releases](https://github.com/drewpi/Unofficial-BattleTech-Extended-Tactics-Installer-Tool/releases)), choose the BATTLETECH folder, tick what you want, and press Install.
 
 Everything else comes from each author's GitHub, at a fixed version that is checked after download. Asset bundles that are already in the Mods folder are kept. With "Reuse asset bundles from another game folder" they are copied from another install. Only missing ones are downloaded (12 GB for all 13).
 
@@ -43,13 +43,15 @@ The whole Mods folder is built in a side folder first. Every file has one owner.
 
 ## Command line
 
-    BEXT-Installer --list
-    BEXT-Installer --check
-    BEXT-Installer --game DIR --install cac,ep,tbd      (or: all, none)
-    BEXT-Installer --game DIR --restore
+Options of `Unofficial-BattleTech-Extended-Tactics-Installer-Tool.exe`:
+
+    --list
+    --check
+    --game DIR --install cac,ep,tbd      (or: all, none)
+    --game DIR --restore
       --source DIR    also take packages, or asset bundles, from this folder
       --offline       download nothing
-    BEXT-Installer --content-hash ZIP     the contentHash of a repository zip, for catalog.json
+    --content-hash ZIP     the contentHash of a repository zip, for catalog.json
 
 ## Changing the code
 
@@ -76,6 +78,6 @@ The whole Mods folder is built in a side folder first. Every file has one owner.
 
 ## License
 
-The installer is under the [MIT License](LICENSE). It contains Newtonsoft.Json, see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+The installer is under the [MIT License](LICENSE), except for the banner: `src/Ui/Banner.jpg` is artwork from the game BATTLETECH and belongs to its owners, and the title in `src/Ui/BannerTitle.png` is set in the font Battletech Oldstyle by Jason M. Knight, which is free for non-profit use. It contains Newtonsoft.Json, see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 The mods are not part of this repository. They belong to their authors, and are downloaded from where the authors published them. This is a fan project, not connected to the makers of BATTLETECH.

@@ -1,6 +1,6 @@
 # Third-party notices
 
-`BEXT-Installer.exe` contains Newtonsoft.Json 13.0.3 (https://github.com/JamesNK/Newtonsoft.Json), under this license:
+`Unofficial-BattleTech-Extended-Tactics-Installer-Tool.exe` contains Newtonsoft.Json 13.0.3 (https://github.com/JamesNK/Newtonsoft.Json), under this license:
 
 The MIT License (MIT)
 

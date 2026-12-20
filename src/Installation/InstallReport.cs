@@ -19,7 +19,7 @@ public class InstallReport
 
     public void Write(GameFolder game, Backup backup)
     {
-        text.AppendLine($"BEXT Installer report, {DateTime.Now:yyyy-MM-dd HH:mm}");
+        text.AppendLine($"Unofficial BattleTech Extended: Tactics Installer Tool report, {DateTime.Now:yyyy-MM-dd HH:mm}");
         text.AppendLine($"Game: {game.Root}");
         text.AppendLine($"Backup: {backup.Folder}");
 

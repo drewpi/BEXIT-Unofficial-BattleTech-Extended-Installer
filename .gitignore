@@ -3,4 +3,4 @@ obj/
 build/
 .vs/
 *.user
-/BEXT-Installer.exe
+/*.exe

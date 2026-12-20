@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Drawing;
 using System.IO;
 using System.Linq;
@@ -42,6 +43,7 @@ public partial class MainForm : Form, IInstallerUi
         selectAllButton.Click += (_, _) => modChoices.ChooseAll();
         clearButton.Click += (_, _) => modChoices.ChooseNone();
         reuseBundlesButton.Click += (_, _) => BrowseForBundles();
+        moreModsLabel.LinkClicked += (_, e) => Process.Start((string)e.Link.LinkData);
         installButton.Click += (_, _) => InstallOrStop();
         undoButton.Click += (_, _) => UndoLastInstall();
         downloadWatch.Tick += (_, _) => LookForBrowserDownloads();
@@ -52,6 +54,13 @@ public partial class MainForm : Form, IInstallerUi
             folderBox.SelectedIndex = 0;
         }
         ShowGameFolder();
+    }
+
+    protected override void OnLoad(EventArgs e)
+    {
+        base.OnLoad(e);
+        Height = Math.Min(Height, Screen.FromControl(this).WorkingArea.Height); // or the buttons can be below the screen
+        CenterToScreen();
     }
 
     protected override void OnShown(EventArgs e)
@@ -173,9 +182,13 @@ public partial class MainForm : Form, IInstallerUi
         {
             return;
         }
+        browserDownloads.LookForFiles(PackagesOnThisPc());
+    }
+
+    private PackageStore PackagesOnThisPc()
+    {
         var cacheFolder = isGameFolderValid ? SelectedGame.Cache : GameFolder.CacheWithoutGame;
-        var downloader = new Downloader(this, downloadsAllowed: false);
-        browserDownloads.LookForFiles(new PackageStore(cacheFolder, Array.Empty<string>(), downloader, Cancellation));
+        return new PackageStore(cacheFolder, bundleSources, new Downloader(this, downloadsAllowed: false), Cancellation);
     }
 
     private void BrowseForBundles()
@@ -204,6 +217,13 @@ public partial class MainForm : Form, IInstallerUi
 
         var game = SelectedGame;
         var chosenIds = modChoices.ChosenIds;
+        var missingDownloads = FindMissingBrowserDownloads(chosenIds);
+        if (missingDownloads.Count > 0)
+        {
+            OfferDownloadPages(missingDownloads);
+            return;
+        }
+
         var question =
             $"Install into {game.Root}?\n\n" +
             "Your Mods folder is replaced. The old one is kept as a backup; mods and settings you added yourself stay there.\n\n" +
@@ -214,6 +234,32 @@ public partial class MainForm : Form, IInstallerUi
             StartWork(
                 () => CreateInstaller(game).Install(chosenIds),
                 "Installed. The first start of the game takes longer than usual.");
+        }
+    }
+
+    private List<Package> FindMissingBrowserDownloads(List<string> chosenIds)
+    {
+        var packages = PackagesOnThisPc();
+        return catalog.InInstallOrder(catalog.WithRequirements(chosenIds))
+            .Select(mod => mod.Package)
+            .Where(package => package.Kind == PackageKind.BrowserDownload && packages.FindLocalFile(package) == null)
+            .GroupBy(package => package.Page) // two mods can come in the same package
+            .Select(group => group.First())
+            .ToList();
+    }
+
+    private void OfferDownloadPages(List<Package> packages)
+    {
+        var question =
+            "These files are still needed, and their site only lets a browser download them:\n\n" +
+            string.Join("\n", packages.Select(package => package.File)) +
+            "\n\nOpen the download pages now? Save the files in your Downloads folder, then press Install again.";
+        if (Confirm(question, MessageBoxIcon.Information))
+        {
+            foreach (var package in packages)
+            {
+                Process.Start(package.Page);
+            }
         }
     }
 

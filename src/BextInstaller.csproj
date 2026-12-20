@@ -2,11 +2,11 @@
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
     <TargetFramework>net472</TargetFramework>
-    <AssemblyName>BEXT-Installer</AssemblyName>
+    <AssemblyName>Unofficial-BattleTech-Extended-Tactics-Installer-Tool</AssemblyName>
     <RootNamespace>BextInstaller</RootNamespace>
     <UseWindowsForms>true</UseWindowsForms>
     <LangVersion>latest</LangVersion>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <DebugType>embedded</DebugType>
     <!-- Debug info names source files. These two keep the folders of the PC that built it out of the exe. -->
@@ -19,6 +19,8 @@
     <Reference Include="System.IO.Compression" />
     <Reference Include="System.IO.Compression.FileSystem" />
     <EmbeddedResource Include="..\catalog.json" LogicalName="catalog.json" />
+    <EmbeddedResource Include="Ui\Banner.jpg" LogicalName="Banner.jpg" />
+    <EmbeddedResource Include="Ui\BannerTitle.png" LogicalName="BannerTitle.png" />
   </ItemGroup>
   <!-- Newtonsoft.Json travels inside the exe, so the installer is one file. -->
   <ItemGroup>

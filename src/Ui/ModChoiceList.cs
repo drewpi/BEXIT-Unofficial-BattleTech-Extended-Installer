@@ -19,8 +19,7 @@ public class ModChoiceList : TableLayoutPanel
         this.catalog = catalog;
         Font = font;
         headingFont = new Font(font, FontStyle.Bold);
-        AutoScroll = true;
-        Padding = new Padding(0, 0, SystemInformation.VerticalScrollBarWidth, 0); // or a horizontal scroll bar appears too
+        AutoSize = true;
         ColumnCount = 1;
 
         foreach (var group in catalog.Choices.GroupBy(mod => mod.Group))

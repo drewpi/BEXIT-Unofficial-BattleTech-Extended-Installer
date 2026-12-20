@@ -11,12 +11,12 @@ namespace BextInstaller;
 public class CommandLine : IInstallerUi
 {
     private const string Help =
-@"BEXT-Installer                        opens the window
-BEXT-Installer --list                 options and their ids
-BEXT-Installer --check                collision check of every possible set of options
-BEXT-Installer --content-hash ZIP     the contentHash of a repository zip, for catalog.json
-BEXT-Installer --game DIR --install cac,ep,tbd   (or: all, or: none for BEXT + CAB only)
-BEXT-Installer --game DIR --restore   puts back the state before the last install
+@"Unofficial-BattleTech-Extended-Tactics-Installer-Tool.exe, without options, opens the window. The options:
+  --list                              options and their ids
+  --check                             collision check of every possible set of options
+  --content-hash ZIP                  the contentHash of a repository zip, for catalog.json
+  --game DIR --install cac,ep,tbd     (or: all, or: none for BEXT + CAB only)
+  --game DIR --restore                puts back the state before the last install
   --source DIR    also take packages from this folder, or asset bundles from this game folder (may be repeated)
   --offline       download nothing";
 
