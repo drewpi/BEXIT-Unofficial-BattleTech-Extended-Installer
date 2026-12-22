@@ -7,7 +7,7 @@
     <RootNamespace>BextInstaller</RootNamespace>
     <UseWindowsForms>true</UseWindowsForms>
     <LangVersion>latest</LangVersion>
-    <Version>1.0.2</Version>
+    <Version>1.0.3</Version>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <DebugType>embedded</DebugType>
     <!-- Debug info names source files. These two keep the folders of the PC that built it out of the exe. -->
