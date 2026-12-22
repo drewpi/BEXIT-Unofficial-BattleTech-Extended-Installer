@@ -279,11 +279,11 @@
       "preselected": true,
       "ucu": "yes",
       "group": "Recommended Core Add-ons",
-      "description": "Hounfor's campaign, 1.7.6. The right edition (with or without CAC) is picked for you, and the files it shares with other mods are merged.",
+      "description": "Hounfor's campaign, 1.7.5b. The right edition (with or without CAC) is picked for you, and the files it shares with other mods are merged.",
       "suggests": ["tbd-medical"],
       "package": {
         "kind": "browserDownload",
-        "version": "1.7.6",
+        "version": "1.7.5b",
         "file": "The Big Deal Add-On – BEX 2.0 Full Pack.zip",
         "page": "https://discourse.modsinexile.com/t/the-big-deal-add-on-for-battletech-extended-tactics/631",
         "size": 62191961,
@@ -312,7 +312,7 @@
       "requires": ["tbd"],
       "package": {
         "kind": "browserDownload",
-        "version": "1.7.6",
+        "version": "1.7.5b",
         "file": "The Big Deal Add-On – BEX 2.0 Full Pack.zip",
         "page": "https://discourse.modsinexile.com/t/the-big-deal-add-on-for-battletech-extended-tactics/631",
         "size": 62191961,
