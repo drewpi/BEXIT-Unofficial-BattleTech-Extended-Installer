@@ -10,6 +10,7 @@ public class BrowserDownloadList : FlowLayoutPanel
 {
     private readonly List<Mod> mods;
     private List<string> shownFiles;
+    private ICollection<string> chosenIds = new List<string>();
 
     public BrowserDownloadList(ModCatalog catalog)
     {
@@ -25,26 +26,34 @@ public class BrowserDownloadList : FlowLayoutPanel
             .ToList();
     }
 
-    public void LookForFiles(PackageStore packages)
+    /// <summary>
+    /// The mods of the second page only need a download when they are ticked: there are too many to ask for all of them.
+    /// </summary>
+    public void LookForFiles(PackageStore packages, ICollection<string> chosen)
     {
-        var files = mods.Select(mod => packages.FindLocalFile(mod.Package)).ToList();
-        if (shownFiles != null && files.SequenceEqual(shownFiles))
+        chosenIds = chosen;
+        var needed = mods.Where(IsNeeded).ToList();
+        var files = needed.Select(mod => packages.FindLocalFile(mod.Package)).ToList();
+        var state = needed.Select((mod, i) => mod.Id + "|" + files[i]).ToList();
+        if (shownFiles != null && state.SequenceEqual(shownFiles))
         {
             return;
         }
-        shownFiles = files;
+        shownFiles = state;
 
         SuspendLayout();
         foreach (var row in Controls.Cast<Control>().ToList())
         {
             row.Dispose(); // this also takes it out of Controls
         }
-        for (var i = 0; i < mods.Count; i++)
+        for (var i = 0; i < needed.Count; i++)
         {
-            Controls.Add(files[i] != null ? FoundRow(mods[i]) : MissingRow(mods[i]));
+            Controls.Add(files[i] != null ? FoundRow(needed[i]) : MissingRow(needed[i]));
         }
         ResumeLayout();
     }
+
+    private bool IsNeeded(Mod mod) => mod.Tab == "" || chosenIds.Contains(mod.Id);
 
     private static Control FoundRow(Mod mod)
     {

@@ -11,7 +11,7 @@ namespace BextInstaller;
 public class CommandLine : IInstallerUi
 {
     private const string Help =
-@"Unofficial-BattleTech-Extended-Tactics-Installer-Tool.exe, without options, opens the window. The options:
+@"BEXTI.exe, without options, opens the window. The options:
   --list                              options and their ids
   --check                             collision check of every possible set of options
   --content-hash ZIP                  the contentHash of a repository zip, for catalog.json

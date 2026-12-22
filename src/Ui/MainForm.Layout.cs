@@ -38,8 +38,8 @@ public partial class MainForm
 
     private void CreateLayout()
     {
-        Text = "Unofficial BattleTech Extended: Tactics Installer Tool";
-        Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); // the exe's own icon, src/Ui/App.ico
+        Text = "BEXTI - BattleTech Extended Tactics Installer";
+        Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); // the exe's own icon, src/BEXTI.ico
         Font = SystemFonts.MessageBoxFont;
         AutoScaleMode = AutoScaleMode.Dpi;
         ClientSize = new Size(1060, 960);
@@ -51,7 +51,7 @@ public partial class MainForm
         AddRow(rows, folderNote);
         AddRow(rows, browserDownloads);
         AddRow(rows, CreateChoiceButtons());
-        AddRow(rows, CreateScrollingChoices(), heightPercent: 70);
+        AddRow(rows, modChoices, heightPercent: 70);
         AddRow(rows, moreModsLabel);
         AddRow(rows, statusLabel);
         AddRow(rows, progressBar);
@@ -118,15 +118,6 @@ public partial class MainForm
         row.Controls.Add(clearButton);
         row.Controls.Add(reuseBundlesButton);
         return row;
-    }
-
-    /// <summary>The list is always as wide as the panel around it, so it only scrolls up and down.</summary>
-    private Control CreateScrollingChoices()
-    {
-        var panel = new Panel { Dock = DockStyle.Fill, AutoScroll = true };
-        modChoices.Dock = DockStyle.Top;
-        panel.Controls.Add(modChoices);
-        return panel;
     }
 
     private Control CreateInstallButtons()

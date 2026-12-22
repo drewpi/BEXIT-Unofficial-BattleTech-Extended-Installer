@@ -100,7 +100,7 @@ public class CollisionCheck
 
     private IEnumerable<HashSet<string>> AllPossibleSets()
     {
-        var choices = catalog.Choices.Select(mod => mod.Id).ToList();
+        var choices = ChoicesThatCanCollide();
         var combinationCount = 1 << choices.Count;
         for (var combination = 0; combination < combinationCount; combination++)
         {
@@ -115,6 +115,30 @@ public class CollisionCheck
             }
         }
     }
+
+    /// <summary>
+    /// A mod whose files no other package has cannot collide, so it does not have to be in every set.
+    /// Without this the number of sets doubles with every mod that is added. A mod that a copy rule mentions still counts:
+    /// the rule decides which files are copied.
+    /// </summary>
+    private List<string> ChoicesThatCanCollide()
+    {
+        var mentioned = catalog.Mods
+            .SelectMany(mod => mod.Copy)
+            .SelectMany(rule => rule.NotWithAny.Concat(new[] { rule.OnlyWith, rule.NotWith }))
+            .Where(id => id != null)
+            .ToHashSet();
+        var withSharedFiles = catalog.Mods
+            .Where(mod => mod.Copy.Any(rule => sharedFiles.TryGetValue(rule, out var files) && files.Count > 0))
+            .Select(mod => mod.Id)
+            .ToHashSet();
+        return catalog.Choices
+            .Select(mod => mod.Id)
+            .Where(id => mentioned.Contains(id) || withSharedFiles.Contains(id) || MayReplaceOthers(catalog.Find(id)))
+            .ToList();
+    }
+
+    private static bool MayReplaceOthers(Mod mod) => mod.MayReplace.Count > 0;
 
     private void CheckSet(HashSet<string> selectedIds)
     {

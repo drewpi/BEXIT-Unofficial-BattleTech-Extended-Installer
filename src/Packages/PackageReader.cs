@@ -61,7 +61,7 @@ public class PackageReader : IDisposable
     /// <summary>Returns the path in the game folder, or null when the rule does not copy this file or folder.</summary>
     private static string FindTarget(Mod mod, CopyRule rule, string path)
     {
-        if (mod.Package.Kind == PackageKind.GitHubSource)
+        if (mod.Package.Kind == PackageKind.GitHubSource && rule.InsideZip == null)
         {
             path = ZipPaths.WithoutTopFolder(path);
         }

@@ -13,6 +13,24 @@ public class Mod
 
     public string Description;
 
+    /// <summary>The window page this mod is listed on: empty for the first, then "more", "utility" and "cheats".</summary>
+    public string Tab = "";
+
+    /// <summary>Ticked when the window opens.</summary>
+    public bool Preselected;
+
+    /// <summary>The mod this one is listed under, as an indented line. It is not listed on its own.</summary>
+    public string ListedUnder = "";
+
+    /// <summary>Lists everything this mod requires under it, as ticked lines.</summary>
+    public bool ShowRequirements;
+
+    /// <summary>Works with the Unofficial Community Update (UCU): "yes", "no", or "unknown" when nobody has tested it.</summary>
+    public string Ucu = "unknown";
+
+    /// <summary>The pictures in this mod were made with an AI image generator.</summary>
+    public bool AiGenerated;
+
     /// <summary>BEXT, ModTek and the asset bundles: installed every time, never offered as a choice.</summary>
     public bool AlwaysInstalled;
 

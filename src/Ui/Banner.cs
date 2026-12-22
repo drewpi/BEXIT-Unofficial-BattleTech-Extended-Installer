@@ -19,7 +19,7 @@ public class Banner : Control
         DoubleBuffered = true;
         ResizeRedraw = true;
         AccessibleRole = AccessibleRole.Graphic;
-        AccessibleName = "UBERTIT: Unofficial BattleTech Extended: Tactics Installer Tool";
+        AccessibleName = "BEXTI - BattleTech Extended Tactics Installer";
     }
 
     private static Image LoadPicture(string name)

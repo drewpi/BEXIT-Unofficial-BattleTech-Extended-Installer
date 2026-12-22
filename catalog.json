@@ -195,7 +195,9 @@
     {
       "id": "cac",
       "name": "CAC (Custom Ammo Categories)",
-      "group": "Add-ons",
+      "preselected": true,
+      "ucu": "yes",
+      "group": "Recommended Core Add-ons",
       "description": "BTX_CAC_Compatibility 2.0.3.2: new weapon and ammo rules, plus CustomUnits. MechResizer, BTMLColorLOSMod, Retrainer and StabilePiloting are left out with it, because they clash.",
       "package": {
         "kind": "gitHubRelease",
@@ -218,7 +220,9 @@
     {
       "id": "solaris",
       "name": "Solaris 7",
-      "group": "Add-ons",
+      "preselected": true,
+      "ucu": "yes",
+      "group": "Recommended Core Add-ons",
       "description": "Mission Pack for BEX 0.2.3: the Solaris 7 mod, the new mission types it uses, and Colourful Flashpoints.",
       "package": {
         "kind": "gitHubRelease",
@@ -237,7 +241,8 @@
     {
       "id": "ep",
       "name": "Expansion Pack",
-      "group": "Add-ons",
+      "preselected": true,
+      "group": "Recommended Core Add-ons",
       "description": "BTX Expansion Pack 1.4.2: more 'Mechs and playable vehicles.",
       "requires": ["cac"],
       "package": {
@@ -271,12 +276,14 @@
     {
       "id": "tbd",
       "name": "The Big Deal",
-      "group": "Add-ons",
-      "description": "Optional. Hounfor's campaign, 1.7.5b. Needs one more file from your browser. The right edition (with or without CAC) is picked for you, and the files it shares with other mods are merged.",
+      "preselected": true,
+      "ucu": "yes",
+      "group": "Recommended Core Add-ons",
+      "description": "Hounfor's campaign, 1.7.6. The right edition (with or without CAC) is picked for you, and the files it shares with other mods are merged.",
       "suggests": ["tbd-medical"],
       "package": {
         "kind": "browserDownload",
-        "version": "1.7.5b",
+        "version": "1.7.6",
         "file": "The Big Deal Add-On – BEX 2.0 Full Pack.zip",
         "page": "https://discourse.modsinexile.com/t/the-big-deal-add-on-for-battletech-extended-tactics/631",
         "size": 62191961,
@@ -300,12 +307,12 @@
     {
       "id": "tbd-medical",
       "name": "The Big Deal: Improved Medical Upgrades",
-      "group": "Add-ons",
+      "group": "Recommended Core Add-ons",
       "description": "Hounfor's optional patch: better Argo med bay upgrades.",
       "requires": ["tbd"],
       "package": {
         "kind": "browserDownload",
-        "version": "1.7.5b",
+        "version": "1.7.6",
         "file": "The Big Deal Add-On – BEX 2.0 Full Pack.zip",
         "page": "https://discourse.modsinexile.com/t/the-big-deal-add-on-for-battletech-extended-tactics/631",
         "size": 62191961,
@@ -321,6 +328,8 @@
     {
       "id": "bn-missions",
       "name": "More Missions",
+      "listedUnder": "lore",
+      "ucu": "yes",
       "group": "Blacknova's mods",
       "description": "More Missions 0.2: Combat Patrol and other new contracts.",
       "requires": ["cac"],
@@ -339,6 +348,7 @@
     {
       "id": "bn-decorations",
       "name": "Company Decorations",
+      "listedUnder": "lore",
       "group": "Blacknova's mods",
       "description": "Company Decorations 1.0.2: medals and awards.",
       "package": {
@@ -355,7 +365,10 @@
     {
       "id": "lore",
       "name": "Lore Pack: 4th Succession War",
-      "group": "Add-ons",
+      "showRequirements": true,
+      "preselected": true,
+      "ucu": "yes",
+      "group": "Recommended Core Add-ons",
       "description": "Blacknova's Lore Pack 0.1.795.",
       "requires": ["cac", "tbd", "solaris", "bn-missions", "bn-decorations"],
       "package": {
@@ -375,6 +388,7 @@
     {
       "id": "bn-command",
       "name": "Command Abilities",
+      "tab": "more",
       "group": "Blacknova's mods",
       "description": "Combat orders for your commander.",
       "requires": ["cac"],
@@ -392,6 +406,7 @@
     {
       "id": "bn-noeasyfix",
       "name": "No Easy Fix",
+      "tab": "more",
       "group": "Blacknova's mods",
       "description": "No Easy Fix 2.0.0: harder refits.",
       "requires": ["cac"],
@@ -409,6 +424,8 @@
     {
       "id": "cato-dialogue",
       "name": "Rep Dialogue Variety",
+      "ucu": "yes",
+      "tab": "more",
       "group": "Cato's mods",
       "description": "New dialogue and portraits for faction representatives.",
       "package": {
@@ -432,6 +449,8 @@
     {
       "id": "cato-tips",
       "name": "Loading Tips",
+      "ucu": "yes",
+      "tab": "more",
       "group": "Cato's mods",
       "description": "More loading screen tips.",
       "package": {
@@ -451,6 +470,8 @@
     {
       "id": "cato-argo",
       "name": "Triple Argo Costs",
+      "ucu": "yes",
+      "tab": "more",
       "group": "Cato's mods",
       "description": "Argo upgrades cost three times as much.",
       "package": {
@@ -471,6 +492,7 @@
     {
       "id": "cato-salvage",
       "name": "Better Clan Salvage",
+      "tab": "more",
       "group": "Cato's mods",
       "description": "More salvage from Clan contracts.",
       "package": {
@@ -490,6 +512,7 @@
     {
       "id": "cato-directorate",
       "name": "Directorate Restored",
+      "tab": "more",
       "group": "Cato's mods",
       "description": "The Aurigan Directorate holds the Reach.",
       "package": {
@@ -509,6 +532,8 @@
     {
       "id": "cato-friendlyfire",
       "name": "Friendly Fire",
+      "ucu": "yes",
+      "tab": "more",
       "group": "Cato's mods",
       "description": "Weapons can hit your own side.",
       "package": {
@@ -520,6 +545,509 @@
       },
       "copy": [
         { "from": "FriendlyFire", "to": "Mods/FriendlyFire" }
+      ]
+    },
+    {
+      "id": "portraitloader",
+      "name": "Commander Portrait Loader",
+      "description": "Loads extra pilot portraits.",
+      "hidden": true,
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "2.0.4",
+        "file": "CommanderPortraitLoader.zip",
+        "repository": "BattletechModders/CommanderPortraitLoader",
+        "sha256": "e0b47c97c0c667894ae961bcc16022be1b9a1015cd6057f13d23388af141f961"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "crystalclear",
+      "name": "Crystal Clear",
+      "ucu": "no",
+      "tab": "utility",
+      "group": "Utility mods",
+      "description": "Removes the grain effect from the Argo and sharpens the picture. Not needed with UCU, which has it built in.",
+      "package": {
+        "kind": "gitHubSource",
+        "version": "v1.4.2 (misc mods)",
+        "repository": "AkiraBrahe/BTX_ExpansionPack",
+        "commit": "4efc01b495b801ef100e1ecacc6dfb1909a11d3f",
+        "contentHash": "81489304c1efaa54e3665958ac6e2fca3f7871dbd9cc60202c27e62812ac1d73"
+      },
+      "copy": [
+        { "insideZip": "**/misc/mods/CrystalClear.zip", "to": "Mods" }
+      ]
+    },
+    {
+      "id": "navcomputer",
+      "name": "Navigation Computer",
+      "ucu": "yes",
+      "tab": "more",
+      "group": "Quality of life",
+      "description": "Highlights factory worlds and Black Market zones on the galaxy map. Keys F1 to F4.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v2.5.0-BEX",
+        "file": "NavigationComputer_v2.5.0-BEX.zip",
+        "repository": "AkiraBrahe/NavigationComputer",
+        "sha256": "e2da3d451c4a9f26bf9d949faa00cc528118330781892213ec680668200712e4"
+      },
+      "requires": ["jwtweaks"],
+      "copy": [
+        { "from": "NavigationComputer", "to": "Mods/NavigationComputer" }
+      ],
+      "mayReplace": [
+        { "files": "Mods/NavigationComputer/**", "of": "bext", "because": "Newer build for BEXT" }
+      ]
+    },
+    {
+      "id": "timeskip",
+      "name": "Time Skip",
+      "tab": "more",
+      "group": "Quality of life",
+      "description": "Shift-click the Captain's Quarters to skip time.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v0.4.0",
+        "file": "BTTimeSkip.zip",
+        "repository": "mcb5637/BTTimeSkip",
+        "sha256": "ba52c6e356abb43fdd2e11b3574b6dee6864b50cd0174b3fc743203c9bc5070d"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "survivablearms",
+      "name": "Survivable Arms",
+      "ucu": "yes",
+      "tab": "more",
+      "group": "Quality of life",
+      "description": "Lower arm gear goes to the salvage pool when only the torso is destroyed.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v1.0.2",
+        "file": "SurvivableArms.zip",
+        "repository": "AkiraBrahe/Survivable-Arms",
+        "sha256": "72c0fb1bcb2c8aa57c30f7e818ab86b069a2dd92e4c26163793fd5a730f34edb"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "clanxpfix",
+      "name": "Clan XP Earned Fix",
+      "tab": "more",
+      "group": "Quality of life",
+      "description": "Clan contracts give as much pilot XP as 5 skull contracts.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "1.0.0.0",
+        "file": "ClanXpEarnedFix.zip",
+        "repository": "NBKRedSpy/ClanXpEarnedFix",
+        "sha256": "b4e61b533b4de76f79f688da2b94e20d393aa6753d37368e11f2759e1b012ab0"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "feelgood",
+      "name": "Feel Good Events Pack",
+      "ucu": "yes",
+      "tab": "more",
+      "group": "Gameplay tweaks",
+      "description": "More positive Argo events, in travel and in orbit, with rewards.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v0.82",
+        "file": "FeelGood_082.zip",
+        "repository": "Navbuoy/FeelGood",
+        "sha256": "7f2d950ebde328f27d09265cf5ed7faf918b171cb8757d4ed6a8917457d72c8e"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "altrep",
+      "name": "Alternative Reputation",
+      "ucu": "yes",
+      "tab": "more",
+      "group": "Gameplay tweaks",
+      "description": "Faction payouts and store prices depend on your reputation.",
+      "package": {
+        "kind": "gitHubSource",
+        "version": "v1.4.2 (misc mods)",
+        "repository": "AkiraBrahe/BTX_ExpansionPack",
+        "commit": "4efc01b495b801ef100e1ecacc6dfb1909a11d3f",
+        "contentHash": "81489304c1efaa54e3665958ac6e2fca3f7871dbd9cc60202c27e62812ac1d73"
+      },
+      "copy": [
+        { "insideZip": "**/misc/mods/AlternativeReputation.zip", "to": "Mods" }
+      ]
+    },
+    {
+      "id": "cantina",
+      "name": "Cantina Missions",
+      "tab": "more",
+      "group": "Gameplay tweaks",
+      "description": "Mercenary jobs from the cantina, like those in MechWarrior 5.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v0.9.1",
+        "file": "BTCantinaMissions-BTX-v0.9.1-beta.zip",
+        "repository": "victorlapin/BTCantinaMissions",
+        "sha256": "a4cf36b166fac3c39acb657ad432fbb3f6a3c3f5f0cd5fd92e0f5ccee94aa7ed"
+      },
+      "requires": ["jwtweaks"],
+      "copy": [
+        { "from": "BTCantinaMissions", "to": "Mods/BTCantinaMissions" }
+      ]
+    },
+    {
+      "id": "edm",
+      "name": "Environmental Design Masks",
+      "ucu": "yes",
+      "tab": "more",
+      "group": "Gameplay tweaks",
+      "description": "New weather effects with debuffs, and a weather briefing before the mission. A few effects, such as volcanic eruptions, are strong.",
+      "package": {
+        "kind": "gitHubSource",
+        "version": "v1.4.2 (misc mods)",
+        "repository": "AkiraBrahe/BTX_ExpansionPack",
+        "commit": "4efc01b495b801ef100e1ecacc6dfb1909a11d3f",
+        "contentHash": "81489304c1efaa54e3665958ac6e2fca3f7871dbd9cc60202c27e62812ac1d73"
+      },
+      "copy": [
+        { "insideZip": "**/misc/mods/EnviromentalDesignMasks.zip", "to": "Mods" }
+      ],
+      "mayReplace": [
+        { "files": "Mods/Abilifier/**", "of": "cac", "because": "The Abilifier build of the Expansion Pack, which Environmental Design Masks needs" }
+      ]
+    },
+    {
+      "id": "biggerspace",
+      "name": "Bigger Space for Campaign",
+      "tab": "more",
+      "group": "Gameplay tweaks",
+      "description": "Opens the whole BEXT map during the original campaign.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v1.0",
+        "file": "BiggerSpace.zip",
+        "repository": "tharbad08/BiggerSpace",
+        "sha256": "a1709230118b1ffd6fb09cdc46dc7ab7c8955dec214bec2fbf52529d7095d907"
+      },
+      "copy": [
+        { "to": "Mods/BiggerSpace" }
+      ]
+    },
+    {
+      "id": "dontshootdead",
+      "name": "Don't Shoot The Dead",
+      "ucu": "yes",
+      "tab": "more",
+      "group": "Gameplay tweaks",
+      "description": "Mechs stop shooting at targets that were killed in melee with support weapons. Saves a little heat and ammo.",
+      "package": {
+        "kind": "browserDownload",
+        "version": "1.9.1-004R",
+        "file": "DontShootTheDead-549-1-9-1-004R-1600758969.zip",
+        "page": "https://www.nexusmods.com/battletech/mods/549?tab=files",
+        "size": 8365,
+        "sha256": "a363122675237130e0ceac0f2f213068d6c1755af0cf3482bb5995c41d4efa8f"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "opportunity",
+      "name": "Opportunity Missions",
+      "ucu": "yes",
+      "tab": "more",
+      "group": "Gameplay tweaks",
+      "description": "Special priority missions with their own rewards turn up now and then.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "1.9.1-686R",
+        "file": "OpportunityMissions.zip",
+        "repository": "AkiraBrahe/OpportunityMissions",
+        "sha256": "7b8cbb7a53af58ae4e21b3d26b3e360b4dfe300b153dc717cf4138868bbed3b3"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "scorchedearth",
+      "name": "Scorched Earth",
+      "ucu": "yes",
+      "tab": "more",
+      "group": "Immersion",
+      "description": "Unlimited decals, so blast marks stay on the map. Looks great, uses more video memory.",
+      "package": {
+        "kind": "browserDownload",
+        "version": "3.0.5",
+        "file": "ScorchedEarth-271-3-0-5-1599516613.zip",
+        "page": "https://www.nexusmods.com/battletech/mods/271?tab=files",
+        "size": 16606,
+        "sha256": "6fdd3d6f1130ff150f27d2de039282a163e1d5db640ff9c9da86d0b3776bfef2"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "heraldry",
+      "name": "Heraldry Picker",
+      "tab": "more",
+      "group": "Pilot sprites and company logos",
+      "description": "Adds all the vanilla heraldry to the emblems you can choose.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v1.1",
+        "file": "HeraldryPicker_v1.1.zip",
+        "repository": "AkiraBrahe/HeraldryPicker",
+        "sha256": "c006e467ccd15369272fe2750e228ad0205c38a967d0fdbe965bb48573cf33fc"
+      },
+      "copy": [
+        { "to": "Mods/HeraldryPicker" }
+      ]
+    },    {
+      "id": "btep",
+      "name": "BTEP",
+      "aiGenerated": true,
+      "ucu": "yes",
+      "tab": "more",
+      "group": "Pilot sprites and company logos",
+      "description": "Portraits only: the 2,100 company emblems in the repository are not installed. About 520 commander and pilot portraits. Large download (315 MB). Commander Portrait Loader is installed with it.",
+      "requires": ["portraitloader"],
+      "package": {
+        "kind": "gitHubSource",
+        "version": "61deea5",
+        "repository": "Amorano/BTEP",
+        "commit": "61deea5ba8be35fdc9bcc91b7efd0d7fd49e1e0d",
+        "contentHash": "24fcd9595aa5a603aed92f189c59529d2cb4de5d030c3a4c2e33d05696068889"
+      },
+      "copy": [
+        { "from": "pilot", "to": "Mods/CommanderPortraitLoader/Portraits", "flattenPicturesWithPrefix": "BTEP_" }
+      ]
+    },
+
+    {
+      "id": "showaffinity",
+      "name": "Show Mech Affinity",
+      "tab": "utility",
+      "group": "Utility mods",
+      "description": "Colour coding and sorting for pilots and 'Mech chassis by affinity.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v1.1.0",
+        "file": "BTShowMechAffinity.zip",
+        "repository": "NBKRedSpy/BTShowMechAffinity",
+        "sha256": "afd19312771fc6801ce2dde515217fedcf46d7622e4c150b1fb3d7f56e22104b"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "showxp",
+      "name": "Show Pilot XP",
+      "tab": "utility",
+      "group": "Utility mods",
+      "description": "Shows a pilot's XP progress in the name bar.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "1.3.1.0",
+        "file": "BtShowXp.zip",
+        "repository": "NBKRedSpy/BtShowXp",
+        "sha256": "c0c6906f09c64b3b9b56c7c4d841c81b4efe77d52bf68b9b51d6b86ebeae51ea"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "hidedays",
+      "name": "Hide Career Mode Days Remaining",
+      "ucu": "yes",
+      "tab": "utility",
+      "group": "Utility mods",
+      "description": "Hides the days remaining in career mode.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v1.7.0",
+        "file": "HideCareerModeDays.zip",
+        "repository": "BattletechModders/HideCareerModeDays",
+        "sha256": "7a446142e1ed6bd89f3790824c242818cfc00851402f2e0abfa66e93a6d3987a"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "spendxp",
+      "name": "Spend That XP!",
+      "tab": "utility",
+      "group": "Utility mods",
+      "description": "Spend a pilot's XP during a mission.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "1.1.0.0",
+        "file": "BT_SpendThatXp.zip",
+        "repository": "NBKRedSpy/BT_SpendThatXp",
+        "sha256": "ffcbe286fd8ae77723c99fa26dc2ecd7b45731cd02a70d66171108f9d8688e64"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "mechdumper",
+      "name": "Mech Dumper",
+      "tab": "utility",
+      "group": "Utility mods",
+      "description": "A tool for modders: writes the data of every 'Mech to a text file.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v1.2.2",
+        "file": "BTMechDumper.zip",
+        "repository": "mcb5637/BTMechDumper",
+        "sha256": "2c2eb96a942e33063c371db1fca2ec3323b700c87d1208d9fcd40747ebcf9eba"
+      },
+      "copy": [
+        { "from": "BTMechDumper", "to": "Mods/BTMechDumper" }
+      ]
+    },
+    {
+      "id": "comstar",
+      "name": "Comstar Hates You",
+      "ucu": "yes",
+      "tab": "cheats",
+      "group": "Cheats and shortcuts",
+      "description": "Comstar-tagged planets always offer Comstar contracts. Helps you hunt rare chassis.",
+      "package": {
+        "kind": "gitHubSource",
+        "version": "v1.4.2 (misc mods)",
+        "repository": "AkiraBrahe/BTX_ExpansionPack",
+        "commit": "4efc01b495b801ef100e1ecacc6dfb1909a11d3f",
+        "contentHash": "81489304c1efaa54e3665958ac6e2fca3f7871dbd9cc60202c27e62812ac1d73"
+      },
+      "copy": [
+        { "insideZip": "**/misc/mods/BTX_ComstarHatesYou.zip", "to": "Mods" }
+      ]
+    },
+    {
+      "id": "skiptravel",
+      "name": "Skip Travel Cutscenes",
+      "tab": "cheats",
+      "group": "Cheats and shortcuts",
+      "description": "Skips the dropship jump and the arrival scenes.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v1.8.0",
+        "file": "SkipTravelCutscenes.zip",
+        "repository": "BattletechModders/SkipTravelCutscenes",
+        "sha256": "23f7dde897f19e8523c89279f9fdf007129d2c814374941de9cbb3dae1f9b738"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "cargoship",
+      "name": "Fell Off A Cargo Ship",
+      "ucu": "yes",
+      "tab": "cheats",
+      "group": "Cheats and shortcuts",
+      "description": "Spawn 'Mechs, gear and upgrades, and travel instantly.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "1.9.1-005R",
+        "file": "FellOffACargoShip.zip",
+        "repository": "mad2342/FellOffACargoShip",
+        "sha256": "71623dced6769ca29262adea0c0b8fb1e55467e2abe2f52c8463394de0f4ae50"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "sldfshops",
+      "name": "SLDF Items in Shops",
+      "tab": "cheats",
+      "group": "Cheats and shortcuts",
+      "description": "Puts lostech in every faction shop.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v1.3",
+        "file": "SLDFItemsInShops.zip",
+        "repository": "tharbad08/SLDFItemsInShopsBEXT-EP",
+        "sha256": "ffa08071647f6408ba323662eb735ecbcad8ec43a4dc5aba66b93cb7ed9ffd39"
+      },
+      "copy": [
+        { "from": "SLDFItemsInShops", "to": "Mods/SLDFItemsInShops" },
+        { "from": "Upgrades2SLDFItems", "to": "Mods/Upgrades2SLDFItems" },
+        { "from": "VanillaZeroItems", "to": "Mods/VanillaZeroItems" }
+      ]
+    },
+    {
+      "id": "overpay",
+      "name": "Stop Overpaying Pilots",
+      "ucu": "yes",
+      "tab": "cheats",
+      "group": "Cheats and shortcuts",
+      "description": "Pilots are paid a lot less.",
+      "package": {
+        "kind": "browserDownload",
+        "version": "0.1.2",
+        "file": "Stop Overpaying Pilots-275-0-1-2.zip",
+        "page": "https://www.nexusmods.com/battletech/mods/275?tab=files",
+        "size": 2111,
+        "sha256": "607c58973c203451de42ed0d4d603bec8928f05b570c7bc2946d48a88c622770"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "cmdrabilities",
+      "name": "Commander Abilities",
+      "tab": "cheats",
+      "group": "Cheats and shortcuts",
+      "description": "Your commander can learn every ability.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v1.2",
+        "file": "BTCommanderAbilities.zip",
+        "repository": "mcb5637/BTCommanderAbilities",
+        "sha256": "1afa6ae97b10e18dfc12871820ea09393b97d49c13e4976d7861453d6c64d289"
+      },
+      "copy": [
+        { "to": "Mods" }
+      ]
+    },
+    {
+      "id": "jwtweaks",
+      "name": "JwTweaks",
+      "hidden": true,
+      "description": "Library that Navigation Computer and Cantina Missions need.",
+      "package": {
+        "kind": "gitHubRelease",
+        "version": "v0.9.1",
+        "file": "BTCantinaMissions-BTX-v0.9.1-beta.zip",
+        "repository": "victorlapin/BTCantinaMissions",
+        "sha256": "a4cf36b166fac3c39acb657ad432fbb3f6a3c3f5f0cd5fd92e0f5ccee94aa7ed"
+      },
+      "copy": [
+        { "from": "JwTweaks", "to": "Mods/JwTweaks", "notWithAny": ["ep", "tbd"] }
       ]
     }
   ]

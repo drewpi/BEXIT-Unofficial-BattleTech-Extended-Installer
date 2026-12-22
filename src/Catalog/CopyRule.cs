@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 
 namespace BextInstaller;
 
@@ -26,6 +27,9 @@ public class CopyRule
     /// <summary>The rule does not apply when this mod is being installed too.</summary>
     public string NotWith;
 
+    /// <summary>The rule does not apply when any of these mods is being installed too.</summary>
+    public List<string> NotWithAny = new();
+
     /// <summary>
     /// Takes only pictures, and puts them all in one folder. The folders they were in become part of the file name,
     /// after this prefix.
@@ -38,6 +42,10 @@ public class CopyRule
     public bool AppliesTo(ISet<string> selectedIds)
     {
         if (OnlyWith != null && !selectedIds.Contains(OnlyWith))
+        {
+            return false;
+        }
+        if (NotWithAny.Any(selectedIds.Contains))
         {
             return false;
         }
