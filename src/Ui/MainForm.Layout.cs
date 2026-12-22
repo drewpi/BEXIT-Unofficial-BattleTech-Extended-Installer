@@ -1,5 +1,6 @@
 using System;
 using System.Drawing;
+using System.Reflection;
 using System.Windows.Forms;
 
 namespace BextInstaller;
@@ -39,7 +40,11 @@ public partial class MainForm
     private void CreateLayout()
     {
         Text = "BEXTI - BattleTech Extended Tactics Installer";
-        Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); // the exe's own icon, src/BEXTI.ico
+        // The whole icon file, not the exe's 32-pixel icon, so that the title bar and taskbar get their own sizes.
+        using (var iconFile = Assembly.GetExecutingAssembly().GetManifestResourceStream("BEXTI.ico"))
+        {
+            Icon = new Icon(iconFile);
+        }
         Font = SystemFonts.MessageBoxFont;
         AutoScaleMode = AutoScaleMode.Dpi;
         ClientSize = new Size(1060, 960);

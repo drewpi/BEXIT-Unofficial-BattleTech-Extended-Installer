@@ -22,6 +22,7 @@
     <EmbeddedResource Include="..\catalog.json" LogicalName="catalog.json" />
     <EmbeddedResource Include="Ui\Banner.jpg" LogicalName="Banner.jpg" />
     <EmbeddedResource Include="Ui\BannerTitle.png" LogicalName="BannerTitle.png" />
+    <EmbeddedResource Include="BEXTI.ico" LogicalName="BEXTI.ico" />
   </ItemGroup>
   <!-- Newtonsoft.Json travels inside the exe, so the installer is one file. -->
   <ItemGroup>
