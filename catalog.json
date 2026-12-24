@@ -22,10 +22,10 @@
       "alwaysInstalled": true,
       "package": {
         "kind": "gitHubRelease",
-        "version": "v4.5.1",
+        "version": "v4.5.2",
         "file": "ModTek.zip",
         "repository": "BattletechModders/ModTek",
-        "sha256": "53c038c1142c1552dcf7687bbee2b00d795b4691ff50a8c10901913cfa2339a9"
+        "sha256": "bda1a5ec4c637ea8d93581a05ed443534ded4cbe1ab58107a197a7b53fb10dde"
       },
       "copy": [
         { "from": "", "to": "" }
